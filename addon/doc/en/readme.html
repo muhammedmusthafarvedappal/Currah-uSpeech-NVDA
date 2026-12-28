@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Currah uSpeech</title>
+</head>
+<body>
+<h1>Currah uSpeech</h1>
+<p>Version 0.1.0. Author: Muhammed Musthafa R V Edappal.</p>
+
+<h2>What it is</h2>
+<p>The voice of the Currah MicroSpeech, the 1983 speech unit for the ZX Spectrum,
+built as an NVDA synthesiser. It contains no ROM and no firmware. The synthesiser
+is ours: a 12-pole LPC allophone engine in the SP0256 family, 3.2 ms parameter
+frames, coarse coefficient quantisation, 10 kHz sample rate and an output limited
+to about 5 kHz. The allophone table is ours too, so every sound is generated
+rather than copied.</p>
+
+<h2>Installing</h2>
+<p>Open the .nvda-addon file, restart NVDA, then choose Currah uSpeech under
+NVDA menu, Preferences, Settings, Speech.</p>
+
+<h2>Settings</h2>
+<ul>
+<li><strong>Voice</strong>: "Currah uSpeech" reads English text with our own
+letter-to-sound rules. "Currah uSpeech (allophone strings)" speaks exactly what
+you type in the Currah notation.</li>
+<li><strong>Variant</strong>: Bright, Normal or Dark. How muffled the voice is.</li>
+<li><strong>Rate, Pitch, Volume</strong>: as usual. Rate changes how long each
+sound lasts, not the pitch.</li>
+</ul>
+
+<h2>The Currah notation</h2>
+<p>Single letters a to z, except x and q, are single phonetic allophones. Brackets
+mark the strong and complex sounds, so "this" is <code>(dth)is</code> and "hello"
+is <code>he(ll)(oo)</code>. Apostrophe, space, comma and full stop are the four
+pauses. Upper case raises the pitch, and in a bracket the last character decides:
+<code>(oUu)</code> is not raised, <code>(ouU)</code> is.</p>
+<p>The pitch ramps rather than jumping, because the intonation is made by changing
+the clock fed to the chip, which moves pitch, formants and the length of each
+sound together. <code>aaAAaaAAaaAAaaAAaa</code> yodels, as the 1983 manual says it
+should.</p>
+
+<h2>Known failures of the text front end</h2>
+<p>The English side is a rule set, not a pronouncing dictionary. It will misread
+names, foreign words, unusual spellings and the "ough" family, and it gives every
+vowel its full value, so it sounds over-articulated. That is what allophone speech
+sounds like. Words that come out wrong are best typed in allophone mode.</p>
+
+<h2>What is ours</h2>
+<p>The frame length, the coefficient widths, the base pitch, every formant and
+level in the allophone table, and the tone settings are our own choices, because
+the chip's internals are not published. They are not claimed as chip facts.</p>
+
+<h2>Licence</h2>
+<p>GNU General Public License, version 2 or later. Allophone names and durations
+come from the published SP0256-AL2 table; the speech conventions come from the
+Currah MicroSpeech programming manual, first edition, 1983.</p>
+</body>
+</html>
